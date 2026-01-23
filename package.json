@@ -7,12 +7,6 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "spinal-env-viewer-bim-manager-service": "https://github.com/spinalcom/spinal-env-viewer-bim-manager-service.git",
-    "spinal-env-viewer-context-geographic-service": "git+https://github.com/spinalcom/spinal-env-viewer-context-geographic-service.git",
-    "spinal-env-viewer-context-menu-service": "git+https://github.com/spinalcom/spinal-env-viewer-context-menu-service.git",
-    "spinal-env-viewer-graph-service": "git+https://github.com/spinalcom/Spinal-Graph-Service.git",
-    "spinal-env-viewer-plugin-group-manager-service": "git+https://github.com/spinalcom/spinal-env-viewer-plugin-group-manager-service.git",
-    "spinal-model-analysis": "git+https://github.com/spinalcom/spinal-model-analysis.git",
     "vue-color": "^2.7.0",
     "vue-virtual-scroller": "^1.0.10"
   },
@@ -27,5 +21,13 @@
   },
   "devDependencies": {
     "babel-plugin-transform-object-rest-spread": "^6.26.0"
+  },
+  "spinalDependencies": {
+    "spinal-env-viewer-bim-manager-service": "spinal-env-viewer-bim-manager-service",
+    "spinal-env-viewer-context-geographic-service": "spinal-env-viewer-context-geographic-service",
+    "spinal-env-viewer-context-menu-service": "spinal-env-viewer-context-menu-service",
+    "spinal-env-viewer-graph-service": "Spinal-Graph-Service",
+    "spinal-env-viewer-plugin-group-manager-service": "spinal-env-viewer-plugin-group-manager-service",
+    "spinal-model-analysis": "spinal-model-analysis@3.2.4"
   }
 }
