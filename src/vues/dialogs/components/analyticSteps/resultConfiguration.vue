@@ -225,13 +225,15 @@ export default {
       ticketProcesses: [],
     };
   },
-  created() {
+  async created() {
     this.CONST_ANALYTIC_RESULT_TYPE = CONSTANTS.ANALYTIC_RESULT_TYPE;
-    const ticketContexts = await spinalServiceTicket.getContexts();
-    console.log('TICKET CONTEXTS : ', ticketContexts);
-
-    this.alarmContexts = ticketContexts
-
+    try {
+      const ticketContexts = await spinalServiceTicket.getContexts();
+      console.log('TICKET CONTEXTS : ', ticketContexts);
+      this.alarmContexts = ticketContexts;
+    } catch (error) {
+      console.error('Failed to load ticket contexts:', error);
+    }
   },
   methods: {
     update(key, value) {
