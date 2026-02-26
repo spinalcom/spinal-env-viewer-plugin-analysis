@@ -227,7 +227,13 @@ export default {
   },
   created() {
     this.CONST_ANALYTIC_RESULT_TYPE = CONSTANTS.ANALYTIC_RESULT_TYPE;
-    this.alarmContexts = spinalServiceTicket.getContexts();
+    const ticketContexts = spinalServiceTicket.getContexts();
+    console.log('TICKET CONTEXTS : ', ticketContexts);
+
+    this.alarmContexts = ticketContexts.map(
+      (context) => context.info
+    )
+
   },
   methods: {
     update(key, value) {
