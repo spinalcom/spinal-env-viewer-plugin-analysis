@@ -28,6 +28,6 @@
     "spinal-env-viewer-context-menu-service": "spinal-env-viewer-context-menu-service",
     "spinal-env-viewer-graph-service": "Spinal-Graph-Service",
     "spinal-env-viewer-plugin-group-manager-service": "spinal-env-viewer-plugin-group-manager-service",
-    "spinal-model-analysis": "spinal-model-analysis@stable-3.x"
+    "spinal-model-analysis": "spinal-model-analysis@stable-v3"
   }
 }
