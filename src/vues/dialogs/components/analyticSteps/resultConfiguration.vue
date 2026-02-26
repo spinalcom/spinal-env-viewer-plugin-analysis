@@ -222,6 +222,7 @@ export default {
       localEndpointModifyAttrInstead: this.endpointModifyAttrInstead, 
       localResultCategoryName: this.resultCategoryName,
       localResultCreateAttributeIfNotExist: this.resultCreateAttributeIfNotExist,
+      alarmContexts: [],
       ticketProcesses: [],
     };
   },
